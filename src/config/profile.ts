@@ -180,7 +180,7 @@ export const timeline = [
   {
     period: "2003 – 2010",
     role: "Earlier Commercial and Client Leadership",
-    org: "McGraw-Hill · Grupo SM · Grupo Santillana — Santiago, Dominican Republic",
+    org: "McGraw-Hill (Feb–Nov 2010) · Grupo SM (2005–2010) · Grupo Santillana (2003–2005) — Santiago, Dominican Republic",
     kind: "Commercial and client advisory",
     summary:
       "Consultative client leadership that established the executive communication, negotiation, and stakeholder skills later applied to construction delivery. These were commercial roles, not construction roles.",
@@ -201,7 +201,7 @@ export const education = [
   {
     credential: "Bachelor of Science in Business Administration",
     org: "Universidad Abierta para Adultos (UAPA), Santiago, Dominican Republic",
-    period: "2007 – 2013",
+    period: "2007 – 2012",
   },
 ] as const;
 

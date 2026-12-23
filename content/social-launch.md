@@ -5,8 +5,8 @@ identical to `src/config/profile.ts` — this file exists so the same wording is
 reused rather than reinvented, and it is the first thing to update when the
 canonical profile changes.
 
-Standing rules: 15+ years (never 10+), PUBLINTER 2011–2021, $30M+ portfolio,
-title "Founder & Senior Construction Project Manager", no credential IDs, no
+Standing rules: 15+ years (never 10+), PUBLINTER 2011–2022, $30M+ portfolio,
+title "Senior Program & Project Manager", no credential IDs, no
 phone number, no street address or ZIP, location limited to Lehi, Utah.
 
 # LinkedIn headline
