@@ -25,7 +25,7 @@ Standing rules, enforced across the site, both résumés and LinkedIn:
 
 | Fact | Value |
 |---|---|
-| Title | Founder & Senior Construction Project Manager |
+| Title | Senior Program & Project Manager |
 | Experience | 15+ years (never 10+) |
 | Project types | Residential, commercial, renovation |
 | PUBLINTER | 2011 – 2022, two roles: Project Manager then Senior Program Manager |

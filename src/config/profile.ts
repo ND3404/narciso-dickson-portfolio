@@ -138,7 +138,7 @@ export const audiencePaths = [
 export const timeline = [
   {
     period: "January 2022 – Present",
-    role: "Founder & Senior Construction Project Manager",
+    role: "Senior Program & Project Manager",
     org: "In Project LLC — Lehi, Utah",
     kind: "Construction Project Controls · Analytics · Digital Solutions",
     summary:
